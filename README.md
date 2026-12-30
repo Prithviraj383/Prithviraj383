@@ -1,15 +1,6 @@
 <div align="center">
-
 <img src="banner.svg" width="100%" alt="Prithviraj: backend engineer, DSA enthusiast, exploring GenAI">
-<img src="typing.svg" width="100%" alt="Building for the web, practising DSA, exploring GenAI">
-
-<a href="https://github.com/Prithviraj383"><img src="b-github.svg" alt="GitHub"></a>
-<a href="https://www.linkedin.com/in/prithviraj-chidri-85857a322/"><img src="b-linkedin.svg" alt="LinkedIn"></a>
-<a href="https://leetcode.com/u/PrithvirajC/"><img src="b-leetcode.svg" alt="LeetCode"></a>
-
-<img src="https://komarev.com/ghpvc/?username=Prithviraj383&style=for-the-badge&color=FF6B9D&label=PROFILE+VIEWS" alt="Profile views">
-<img src="https://img.shields.io/github/followers/Prithviraj383?style=for-the-badge&color=FFD43B&labelColor=000000" alt="Followers">
-
+<img src="typing.svg" width="100%" alt="code sleep -r">
 </div>
 
 ---
@@ -21,11 +12,7 @@ class Prithviraj:
     role = "Backend Engineer"
     university = "JSS Science and Technology University, Mysuru"
     focus = ["Backend", "DSA", "GenAI"]
-    languages = ["JavaScript", "TypeScript", "Python"]
-
-    currently_building = [
-        "A 2048 game with an Expectimax AI (team project)",
-    ]
+    hobbies = ["Chess", "Badminton", "DoomScrolling"]
 ```
 
 ## `$ neofetch`
@@ -34,10 +21,27 @@ class Prithviraj:
 
 ## `$ stack --list`
 
-<img src="s-lang.svg" width="100%" alt="JavaScript, TypeScript, Python, HTML, CSS">
-<img src="s-front.svg" width="100%" alt="React, Vite">
-<img src="s-tools.svg" width="100%" alt="Git, GitHub, Jupyter">
-<img src="s-focus.svg" width="100%" alt="Backend, DSA, GenAI">
+**`languages/`**
+
+<p>
+<img src="https://skillicons.dev/icons?i=c,cpp,python,js,html,css" alt="C, C++, Python, JavaScript, HTML, CSS">
+</p>
+
+**`backend/`**
+
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,postgres,redis" alt="Node.js, Express.js, PostgreSQL, Redis">
+</p>
+
+**`tools-and-tech/`**
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,docker,supabase" alt="Git, GitHub, Docker, Supabase">
+</p>
+
+<p>
+<img src="https://img.shields.io/badge/Hugging%20Face-FFD43B?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face">
+</p>
 
 ## `$ ls -la ~/projects`
 
@@ -56,6 +60,11 @@ class Prithviraj:
 
 ## `$ connect --with-me`
 
-<img src="exit.svg" width="100%" alt="Open to collaboration">
+<div align="center">
+<a href="https://www.linkedin.com/in/prithviraj-chidri-85857a322/"><img src="https://img.shields.io/badge/LinkedIn-74C0FC?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPGNpcmNsZSBjeD0iNCIgY3k9IjQiIHI9IjMiLz48cGF0aCBkPSJNMS41IDloNXYxNGgtNXpNOS41IDloNC44djJjMS0xLjUgMi41LTIuNCA0LjUtMi40IDMuNTAwIDAgNC43MDAgMi4zMDAgNC43MDAgNlYyM2gtNXYtNy41YzAtMS43MDAtLjMtMy0yLTNzLTIuMjAwIDEuMzAwLTIuMjAwIDNWMjNIOS41MDB6Ii8%2BPC9zdmc%2B&logoColor=black" alt="LinkedIn"></a>
+<a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=prithvichidri002@gmail.com"><img src="https://img.shields.io/badge/Gmail-FF6B9D?style=for-the-badge&logo=gmail&logoColor=black" alt="Gmail"></a>
+<a href="https://leetcode.com/u/PrithvirajC/"><img src="https://img.shields.io/badge/LeetCode-FFD43B?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"></a>
+<a href="https://github.com/Prithviraj383"><img src="https://img.shields.io/badge/GitHub-FFFDF5?style=for-the-badge&logo=github&logoColor=black" alt="GitHub"></a>
+</div>
 
 <div align="center"><code>// learn. build. commit. repeat.</code></div>
